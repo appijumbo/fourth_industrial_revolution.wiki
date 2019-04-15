@@ -8,22 +8,22 @@ a fusion of technologies..."
 
 * In UK , AI to eliminate 7 million, create 7.2 million jobs by 2037
 
-* Startup acceleratorsan important mechanismto help solve global job creation crisis
+* Startup accelerators an important mechanism to help solve global job creation crisis
 
-* 163 accelertor programs in UK
+* 163 accelerator programs in UK
 
 ## Training and certification
-Pressing need for effective ways to fasillitate aquisition of skills and job loss
+Pressing need for effective ways to facilitate acquisition of skills and job loss
 
-Lifelong retraing:
-short-cycle courses, experience on the job, exposure to new projects esential
+Lifelong retraining:
+short-cycle courses, experience on the job, exposure to new projects essential
 
 Flexible and portable training / certs needed 
 
 
 ## World Economic Forum 2018 Future of Jobs
 
-* By 2022 1/2 of world employees will require upskilling 
+* By 2022 1/2 of world employees will require up-skilling 
 A new age of good jobs.. but risk of widening skills gap, inequality and polarization
 
 * Drivers of change 2018-2022
@@ -36,14 +36,14 @@ A new age of good jobs.. but risk of widening skills gap, inequality and polariz
 * Companies priority No. 1 is availability of local talent
 1/2 of companies expect automation to reduce full-time workforce by 2022
 
-* business to expand use of contractors doing speciallised work
+* business to expand use of contractors doing specialised work
 Remote staffing
 
 * 'Flexible' employment
 
 * Expansion of machines to share work tasks in decision-making, admin , information tasks
 
-* 75 million jobs displaced by division of labour from human to human-machines
+* 75 million jobs displaced by division of labor from human to human-machines
 
 * Emerging in demand roles 2018-2022
     1) Data analysts and scientists
@@ -72,7 +72,7 @@ Remote staffing
 
     10) Space
     
-    11) behavioural sciences/ economics
+    11) behavioral sciences/ economics
     
 Human skills
     * emotional intelligence
@@ -83,22 +83,22 @@ Human skills
     
 * by 2022 skills required to perform most jobs will have shifted significantly
 
-* 54% of emloyees will require reskilling
+* 54% of employees will require re-skilling
 
 * Employers
     1) hire staff with these new tech skills
-    2) 1/4 unnlikley to retarain existing employess
-    3) 2/3 excpect staff to 'adapt'
-    4) 2/3 of staff most affected least likley to recive training
+    2) 1/4 unlikely to retrain existing employees
+    3) 2/3 expect staff to 'adapt'
+    4) 2/3 of staff most affected least likely to receive training
     
-* Business have an 'augmentation' stratergy
+* Business have an 'augmentation' strategy
 
 > " Policy makers , regulators and educators will need 
-to play a fundamental role in helping those wha are displaced
-...tackling improvements to eduvcation and training systems.."
+to play a fundamental role in helping those who are displaced
+...tackling improvements to education and training systems.."
 
 
-LSE blog: We need to incubate unicorn entrepreners, not ideas
+LSE blog: We need to incubate unicorn entrepreneurs, not ideas
 Success comes from entrepreneurial skills... VC's only 5% of unicorns
 
 ## Digital Economy
@@ -109,20 +109,20 @@ Success comes from entrepreneurial skills... VC's only 5% of unicorns
 
 * Data privacy/ cyber threats
 
-* 2018 $1200 billion spent on digital transformation - only 1% acheive these goals
+* 2018 $1200 billion spent on digital transformation - only 1% achieve these goals
 
-* A more connected world means citizens have higher excpectations
+* A more connected world means citizens have higher expectations
 
-* > "an employer in the financial services industry facing a shortage of data analysist
+* > "an employer in the financial services industry facing a shortage of data analysis
 ...consider applicants from a different industry"
 
 
 * Employers look for 'adjacent' skills
 
-* The tendency of new global platforms to dominate winner-take-all markets (manopolies)
+* The tendency of new global platforms to dominate winner-take-all markets (monopolies)
 exacerbate inequality and social fragmentation
 
-* 1/2 worlds houshold wealth ...owned by 1% of population
+* 1/2 worlds household wealth ...owned by 1% of population
 
 * Adaptive leadership: experiment driven to find big data/AI/fast data opportunities
 
@@ -130,7 +130,7 @@ exacerbate inequality and social fragmentation
 Private tech source of authority developing its own certs, standards polices etc.
 [public money, public code]
 
-* Financing of sustainable development see less as charity and governemnt
+* Financing of sustainable development see less as charity and government
 
 * > "Bold action against climate change necessary..... $26 trillion boost to economy"
 
